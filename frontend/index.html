@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Business Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>AI Business Dashboard</h1>
+
+    <div class="card">
+        <h2>Sales Summary</h2>
+        <p>Total Revenue: ₹<span id="totalRevenue">0</span></p>
+        <p>Total Quantity Sold: <span id="totalQuantity">0</span></p>
+        <button onclick="loadSummary()">Refresh Summary</button>
+    </div>
+
+    <div class="card">
+        <h2>Add New Sale</h2>
+        <form id="saleForm">
+            <input type="date" id="date" required>
+            <input type="text" id="product_name" placeholder="Product Name" required>
+            <input type="number" id="revenue" placeholder="Revenue" required>
+            <input type="number" id="quantity" placeholder="Quantity" required>
+            <button type="submit">Add Sale</button>
+        </form>
+    </div>
+
+    <div class="card">
+        <h2>Expense Summary</h2>
+        <p>Total Expense: ₹<span id="totalExpense">0</span></p>
+        <button onclick="loadExpenseSummary()">Refresh Expenses</button>
+    </div>
+
+    <div class="card">
+    <h2>All Sales</h2>
+    <table border="1" width="100%">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Date</th>
+                <th>Product</th>
+                <th>Revenue</th>
+                <th>Quantity</th>
+            </tr>
+        </thead>
+        <tbody id="salesTable"></tbody>
+    </table>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
